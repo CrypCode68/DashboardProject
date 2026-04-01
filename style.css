@@ -6,13 +6,15 @@
 
 body {
   background: #f5f5f5;
+  display: flex;
+  margin: 0;
 
   /* font-family: Arial,sans-serif; */
 }
 
 .Topbar {
   width: 220px;
-  height: 100vh;
+  height: 120vh;
 
   background: #fff;
   padding: 18px 14px;
@@ -120,8 +122,8 @@ body {
 
 .friend .name {
   font-weight: bold;
-  border: 2px solid royalblue;
-  font-size: 16px;
+
+  font-size: 15px;
 }
 
 .friend .status {
@@ -129,4 +131,166 @@ body {
   color: #b3b3b3;
   margin-bottom: 14px;
   letter-spacing: 1px;
+}
+
+.Settingsbar {
+  margin-bottom: 28px;
+  padding: 9px 8px;
+  align-items: center;
+}
+
+.Settingsbar h3 {
+  font-size: 11px;
+  color: #b3b3b3fa;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+}
+
+.settings-icon {
+  display: flex;
+  text-decoration: none;
+  margin-bottom: 25px;
+  gap: 6px;
+  font-size: 14px;
+  color: black;
+}
+
+.settings-icon:hover {
+  background: #f3f2ff;
+  color: #6c63ff;
+}
+
+.Logout-icon {
+  display: flex;
+  text-decoration: none;
+  margin-bottom: 25px;
+  gap: 8px;
+  font-size: 14px;
+  color: red;
+}
+
+.Logout-icon:hover {
+  background: #f3f2ff;
+  color: black;
+}
+
+/* 
+First section */
+
+.course-overview {
+  padding: 20px;
+  border: 2px solid green;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+.coursebar {
+  border-radius: 20px;
+  display: flex;
+
+  padding: 15px 20px;
+  align-items: center;
+  justify-content: space-between;
+  background: #f1f2f6;
+}
+
+.search-bar {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  border-radius: 30px;
+  padding: 10px 15px;
+  width: 60%;
+  background: #fff;
+}
+
+.search-bar input {
+  border: none;
+  outline: none;
+  background: transparent;
+  width: 100%;
+}
+
+.course-action {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.icon-btn {
+  border: 1px solid rgba(0, 0, 0, 0.233);
+  background: #f1f2f6;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.dashboard-profile {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.avatar {
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* HERO CARD */
+
+.course-info {
+  border: 2px solid green;
+  gap: 16px;
+  border-radius: 24px;
+  padding: 18px;
+  color: white;
+  background: linear-gradient(135deg, #6c63ff, #7d5fff);
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+  width: 700px;
+}
+
+.course-info p {
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+.course-info h1 {
+  font-size: 34px;
+  line-height: 1.2;
+}
+
+.join-btn {
+  width: 138px;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 30px;
+  color: white;
+  cursor: pointer;
+  background: black;
+
+  gap: 1px;
+  display: inline-flex;
+  align-items: center;
+}
+
+.join-btn i {
+  font-size: 8px;
+  border-radius: 50%;
+  padding: 9px;
+  width: 28px;
+  height: 28px;
+  background: white;
+  color: black;
+  align-items: center;
+  justify-content: center;
+  margin-left: 12px;
+}
+
+.join-btn p {
 }
